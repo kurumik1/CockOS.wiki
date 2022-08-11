@@ -1,1 +1,2 @@
 CockAssEmbly is a powerful(shitty) coding language use to craft great(shitty) programs.
+read this for better explanation https://alekseiarepiev.gitbook.io/cockassembly-docs/getting-started/making-a-.cok
