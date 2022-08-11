@@ -3,6 +3,7 @@
 CockOS has its own file system. You can navigate through it with setdir (directory)
 ### Example
 `setdir FileSys\\Programs`
+
 You can see the contents of the current directory with dircont
 
 ## Files ##
