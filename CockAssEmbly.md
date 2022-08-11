@@ -1,0 +1,1 @@
+CockAssEmbly is a powerful(shitty) coding language use to craft great(shitty) programs.
